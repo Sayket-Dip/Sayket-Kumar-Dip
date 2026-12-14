@@ -54,7 +54,7 @@ Status: Submitted for Peer Review — CVPR
 
 ## 📫 Connect With Me
 
-- LinkedIn: [Your LinkedIn URL](https://www.linkedin.com/)
+- LinkedIn: https://www.linkedin.com/in/sayket-kumar-01a930429/
 - Email: Your professional email
 
 ---
